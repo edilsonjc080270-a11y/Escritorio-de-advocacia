@@ -1,0 +1,6 @@
+{
+  "name": "EJC Advogados",
+  "description": "Escritório de advocacia especializado em Direito Trabalhista Empresarial e Direito Previdenciário, com foco em defesa estratégica, compliance trabalhista e planejamento previdenciário.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
